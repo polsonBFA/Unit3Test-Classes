@@ -29,5 +29,5 @@ Goals Scored: 15<br>
    
 Resources
 Use the link below to select a group in the World Cup 2022 to simulate.<br>
-[Matches](https://www.bbc.com/pidgin/sport-63818464)
+[Matches](https://www.bbc.com/sport/football/world-cup/schedule#GroupStage)
 
