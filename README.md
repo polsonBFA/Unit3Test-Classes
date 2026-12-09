@@ -27,7 +27,7 @@ Netherlands: 2 0 1 7<br>
 Matches Played: 6<br>
 Goals Scored: 15<br>
    
-Resources
+**Resources**<br>
 Use the link below to select a group in the World Cup 2022 to simulate.<br>
 [Matches](https://www.bbc.com/sport/football/world-cup/schedule#GroupStage)
 
