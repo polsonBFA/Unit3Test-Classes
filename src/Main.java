@@ -2,7 +2,11 @@
 class Main {
   public static void main(String[] args) 
   {
-    //Write code to test your class here
+    SoccerTeam Mx = new SoccerTeam("Mexico");
+    SoccerTeam Sa = new SoccerTeam("South Africa");
+    SoccerTeam Sk = new SoccerTeam("South Korea");
+    SoccerTeam Cr = new SoccerTeam("Czech Republic");
+
   }
   
 }
